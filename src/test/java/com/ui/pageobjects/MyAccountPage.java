@@ -13,7 +13,7 @@ public class MyAccountPage extends BrowserUtility {
 	}
 	
 
-	private static final By USERNAME_LINKTEXT = By.cssSelector("a[class=\"account\"] span");
+	private static final By USERNAME_LINKTEXT = By.cssSelector("a[class='account'] span");
 	
 	
 	public String getUserName() {

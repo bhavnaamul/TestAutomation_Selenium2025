@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="methods" name="Failed suite [AutomationPractice]" guice-stage="DEVELOPMENT">
+  <test thread-count="2" parallel="methods" name="UITest(failed)">
+    <classes>
+      <class name="com.ui.tests.LoginTests2$LoginTest">
+        <methods>
+          <include name="loginTest" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- com.ui.tests.LoginTests2$LoginTest -->
+      <class name="com.ui.tests.LoginTests">
+        <methods>
+          <include name="invalidCredential"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.ui.tests.LoginTests -->
+    </classes>
+  </test> <!-- UITest(failed) -->
+</suite> <!-- Failed suite [AutomationPractice] -->

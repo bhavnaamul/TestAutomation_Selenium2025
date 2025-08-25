@@ -1,0 +1,26 @@
+{
+    "environment":{
+        "env": "QA",
+        "QA":{
+            "URL":"http://www.automationpractice.pl/index.php",
+            "emailAddress" :"cagew74825@mardiek.com",
+            "Password": "password"
+        },
+        "DEV":{
+            "URL":"http://www.automationpractice.pl/index.php",
+            "emailAddress" :"cagew74825@mardiek.com",
+            "Password": "password"
+        },
+        "PREUAT":{
+            "URL":"http://www.automationpractice.pl/index.php",
+            "emailAddress" :"cagew74825@mardiek.com",
+            "Password": "password"
+        },
+        "UAT":{
+            "URL":"http://www.automationpractice.pl/index.php",
+            "emailAddress" :"cagew74825@mardiek.com",
+            "Password": "password"
+        }
+
+    }
+}

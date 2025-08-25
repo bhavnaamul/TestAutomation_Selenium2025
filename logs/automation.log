@@ -1,0 +1,14 @@
+2025-08-25 22:43:24 [main] INFO com.ui.pageobjects.HomePage::goToWebsite::85 Launching the application-------- 
+2025-08-25 22:43:31 [main] INFO com.ui.pageobjects.HomePage::goToLoginPage::28 Navigating to Homepage of the website---- 
+2025-08-25 22:43:31 [main] INFO com.ui.pageobjects.HomePage::clickOnElement::99 performing click operation on the application--------- 
+2025-08-25 22:43:32 [main] INFO com.ui.pageobjects.LoginPage::enterText::104 entering text in the field--------- 
+2025-08-25 22:43:32 [main] INFO com.ui.pageobjects.LoginPage::enterText::104 entering text in the field--------- 
+2025-08-25 22:43:32 [main] INFO com.ui.pageobjects.LoginPage::clickOnElement::99 performing click operation on the application--------- 
+2025-08-25 22:43:33 [main] INFO com.ui.pageobjects.MyAccountPage::getVisibleText::110 get the visible text of the field--------- 
+2025-08-25 22:43:34 [main] INFO com.ui.pageobjects.HomePage::goToWebsite::85 Launching the application-------- 
+2025-08-25 22:43:38 [main] INFO com.ui.pageobjects.HomePage::goToLoginPage::28 Navigating to Homepage of the website---- 
+2025-08-25 22:43:38 [main] INFO com.ui.pageobjects.HomePage::clickOnElement::99 performing click operation on the application--------- 
+2025-08-25 22:43:39 [main] INFO com.ui.pageobjects.LoginPage::enterText::104 entering text in the field--------- 
+2025-08-25 22:43:39 [main] INFO com.ui.pageobjects.LoginPage::enterText::104 entering text in the field--------- 
+2025-08-25 22:43:40 [main] INFO com.ui.pageobjects.LoginPage::clickOnElement::99 performing click operation on the application--------- 
+2025-08-25 22:43:41 [main] INFO com.ui.pageobjects.MyAccountPage::getVisibleText::110 get the visible text of the field--------- 
