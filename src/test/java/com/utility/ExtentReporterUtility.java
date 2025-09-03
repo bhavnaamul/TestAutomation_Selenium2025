@@ -9,7 +9,6 @@ public class ExtentReporterUtility {
 	private static ThreadLocal<ExtentTest> extentTest = new ThreadLocal<ExtentTest>();
 	
 	public static void setupSparkrepporter(String reportName) {
-		
 		ExtentSparkReporter extentSparkReporter = new ExtentSparkReporter(System.getProperty("user.dir") + "\\Reports\\"+reportName);
 		extentReports = new ExtentReports();
 		extentReports.attachReporter(extentSparkReporter);

@@ -92,7 +92,7 @@ public class BrowserUtility {
 	}
 	
 	public void close(){
-		logger.info("MaClosing the window--------");
+		logger.info("Closing the window--------");
       driver.get().close();
 	}
 	public void clickOnElement(By element) {

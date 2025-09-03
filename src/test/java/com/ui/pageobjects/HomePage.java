@@ -2,6 +2,7 @@ package com.ui.pageobjects;
 
 import org.apache.logging.log4j.Logger;
 import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
 
 import com.constants.Browser;
 import com.constants.ENV;
@@ -20,7 +21,12 @@ public final class HomePage extends BrowserUtility {
 		super(browserName,isHeadless);
 //		goToWebsite("http://www.automationpractice.pl/index.php");
 		goToWebsite(PropertyUtils.propertyLoader(ENV.QA, "URL"));
-
+	}
+	
+	public HomePage(WebDriver driver) {
+		super(driver);
+//		goToWebsite("http://www.automationpractice.pl/index.php");
+		goToWebsite(PropertyUtils.propertyLoader(ENV.QA, "URL"));
 	}
 
 	
